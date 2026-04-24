@@ -1,5 +1,5 @@
 import itertools
-
+import webbrowser
 operation = """
  Список операций
 Отрицание: ~A или !A
@@ -54,3 +54,4 @@ else:
         print("\nМолаг Бал вамт не доволен логическое выражение введено неверно")
 print('*'*40)
 print('THATS THAT') #MFDoom-THAT's THAT
+webbrowser.open('https://youtu.be/Q_mSiKhXqaM?si=vy0pIJwqeQhH3B_E')
